@@ -1,0 +1,336 @@
+/* ===== RESET & BASE ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #333;
+  background: #f8f9fa;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0d3b5e;
+  padding: 18px 48px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+}
+
+nav .logo {
+  color: #f9c74f;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+nav ul a {
+  color: #cce4f7;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: color 0.2s;
+}
+
+nav ul a:hover { color: #f9c74f; }
+
+/* ===== HERO ===== */
+.hero {
+  background: linear-gradient(rgba(13,59,94,0.80), rgba(15,140,107,0.75)),
+              url('image/about.jpg.png') center/cover no-repeat !important;
+  color: white;
+  text-align: center;
+  padding: 110px 24px 90px;
+}
+
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+   color: white !important; 
+
+}
+
+.hero p {
+  font-size: 1.1rem;
+color: rgba(255,255,255,0.88) !important; 
+  max-width: 580px;
+  margin: 0 auto 36px;
+  line-height: 1.8;
+}
+
+.btn {
+  background: #f9c74f;
+  color: #0d3b5e;
+  padding: 14px 34px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: inline-block;
+  transition: background 0.2s, transform 0.2s;
+  letter-spacing: 0.3px;
+}
+
+.btn:hover {
+  background: #e6b52e;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #f9c74f;
+  color: #f9c74f;
+  margin-left: 12px;
+}
+
+.btn-outline:hover {
+  background: #f9c74f;
+  color: #0d3b5e;
+}
+
+/* ===== STATS BAR ===== */
+.stats-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: white;
+  border-bottom: 1px solid #e8edf2;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.stat-item {
+  padding: 24px 16px;
+  text-align: center;
+  border-right: 1px solid #e8edf2;
+  transition: background 0.2s;
+}
+
+.stat-item:last-child { border-right: none; }
+.stat-item:hover { background: #f0f7ff; }
+
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a6ea8;
+}
+
+.stat-label {
+  font-size: 0.72rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 72px 48px;
+  text-align: center;
+}
+
+section:nth-child(even) { background: #f0f4f8; }
+
+section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #0d3b5e;
+  margin-bottom: 12px;
+}
+.section-img {
+  width: 100%;
+  max-width: 680px;
+  border-radius: 14px;
+  margin: 28px auto 20px;
+  display: block;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+}
+section p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.8;
+  max-width: 640px;
+  margin: 0 auto 32px;
+}
+
+/* ===== ABOUT SECTION ===== */
+#about {
+  background: white;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#about p {
+  text-align: center;
+}
+
+.cert-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.cert {
+  background: #eaf2fb;
+  border: 1px solid #b8d4ee;
+  color: #1a5276;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* ===== PROJECT CARDS ===== */
+#projects { background: #f0f4f8; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 40px;
+  text-align: left;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 28px 24px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  border-top: 4px solid #1a6ea8;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 28px rgba(0,0,0,0.12);
+}
+
+.card:nth-child(1) { border-top-color: #f9c74f; }
+.card:nth-child(2) { border-top-color: #1a6ea8; }
+.card:nth-child(3) { border-top-color: #0f8c6b; }
+.card:nth-child(4) { border-top-color: #e05c2b; }
+.card:nth-child(5) { border-top-color: #7b5ea7; }
+.card:nth-child(6) { border-top-color: #c0392b; }
+
+.card-icon { font-size: 2rem; margin-bottom: 12px; }
+
+.card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0d3b5e;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 0.88rem;
+  color: #666;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 100%;
+}
+.card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+/* ===== IMPACT SECTION ===== */
+#impact {
+  background: linear-gradient(135deg, #0d3b5e, #0f6e56);
+  color: white;
+}
+
+#impact h2 { color: white; }
+#impact > p { color: rgba(255,255,255,0.7); }
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.stat {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 14px;
+  padding: 28px 36px;
+  min-width: 160px;
+  transition: background 0.2s;
+}
+
+.stat:hover { background: rgba(255,255,255,0.18); }
+
+.stat h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #f9c74f;
+  margin-bottom: 6px;
+}
+
+.stat p {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.75);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+  max-width: 100%;
+}
+
+/* ===== JOIN / CTA SECTION ===== */
+#join {
+  background: white;
+  padding: 80px 48px;
+}
+
+#join h2 { color: #0d3b5e; }
+
+.cta-buttons {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #0a2a42;
+  color: rgba(255,255,255,0.5);
+  text-align: center;
+  padding: 28px 40px;
+  font-size: 0.82rem;
+  line-height: 1.8;
+}
+
+footer p:last-child {
+  color: #f9c74f;
+  font-weight: 600;
+  margin-top: 6px;
+  letter-spacing: 0.5px;
+}
